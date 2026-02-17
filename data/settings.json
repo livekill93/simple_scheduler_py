@@ -1,0 +1,6 @@
+{
+  "transparency": 0.85,
+  "display_months": 3,
+  "color_template": {"name": "default", "colors": ["#1E90FF", "#32CD32", "#FF8C00"]},
+  "auto_start": false
+}
